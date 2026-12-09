@@ -4,6 +4,8 @@
 
 Live site: https://baigfizza.github.io/CIT-Project4-DevTools2/
 
+Submission document (all screenshots and answers): [Project4-DevTools-FizzaBaig.pdf](Project4-DevTools-FizzaBaig.pdf)
+
 A copy of my Project 2 Giga Pet game, used to practice Chrome DevTools:
 
 - **Part 1 – Network panel:** added a `data.json` file and a **Load data** button that fetches it with JavaScript (AJAX), then inspected headers, timing, throttling, filters, and request blocking.
